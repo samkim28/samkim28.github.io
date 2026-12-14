@@ -452,49 +452,6 @@ figure {
   color: var(--muted);
   font-size: 0.6875rem;
 }
-.capabilities-strip {
-  border-block: 1px solid var(--line);
-}
-.capabilities-strip > div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  padding-block: 25px;
-  font-size: 0.6875rem;
-  color: var(--muted);
-}
-.capabilities-strip span:first-child {
-  color: var(--ink);
-  font-weight: 600;
-}
-.frustration-list {
-  list-style: none;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0 48px;
-}
-.frustration-list li {
-  display: flex;
-  gap: 14px;
-  padding: 18px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.875rem;
-  line-height: 1.6;
-  color: var(--muted);
-}
-.frustration-list li::before {
-  content: "−";
-  color: #87918d;
-}
-.problem-close {
-  margin-top: 28px;
-  font-size: 0.875rem;
-}
-.problem-close strong {
-  font-weight: 550;
-  color: var(--ink);
-}
 .service-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -517,15 +474,6 @@ figure {
   margin-bottom: 28px;
   font-size: 0.875rem;
   line-height: 1.8;
-}
-.card-note {
-  display: block;
-  width: 100%;
-  padding-top: 16px;
-  margin-top: auto;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.625rem;
 }
 .management {
   display: grid;
@@ -693,48 +641,6 @@ figure {
   font-weight: 550;
   margin-bottom: 4px;
 }
-.examples-layout {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 90px;
-}
-.examples-layout .section-heading {
-  margin: 0;
-}
-.examples-layout h2 {
-  font-size: clamp(2rem, 3vw, 2.6rem);
-}
-.illustration-note {
-  max-width: 250px !important;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-  font-size: 0.6875rem;
-}
-.example {
-  display: grid;
-  grid-template-columns: 30px 1fr;
-  gap: 16px;
-  padding-block: 28px;
-  border-top: 1px solid var(--line);
-}
-.example:first-child {
-  padding-top: 0;
-  border-top: 0;
-}
-.example:last-child {
-  padding-bottom: 0;
-}
-.example-number {
-  color: #657269;
-  font-size: 0.6875rem;
-  padding-top: 2px;
-}
-.example h3 {
-  margin-block: 8px 10px;
-}
-.example p {
-  font-size: 0.875rem;
-}
 .approach {
   background: #222e2b;
   color: #f6f8f5;
@@ -834,16 +740,6 @@ figure {
   font-size: 0.75rem;
   font-weight: 550;
 }
-.plan-featured {
-  border-color: #b6c0eb;
-  background: #f2f4ff;
-}
-.plan-featured .mini-label {
-  color: var(--accent);
-}
-.plan-featured .plan-format {
-  border-color: #d4daf1;
-}
 .pricing-note {
   margin-top: 24px;
   font-size: 0.6875rem;
@@ -881,30 +777,6 @@ figure {
   background: #eef1ef;
   padding-block: 82px;
 }
-.final-inner {
-  text-align: center;
-}
-.final-inner h2 {
-  font-size: clamp(2rem, 3.5vw, 3rem);
-}
-.final-inner h2 span {
-  color: var(--accent);
-}
-.final-inner > p:not(.eyebrow) {
-  max-width: 620px;
-  margin: 26px auto 28px;
-  font-size: 0.9375rem;
-}
-.final-inner .button {
-  min-width: 145px;
-}
-.contact-context {
-  display: block;
-  margin-top: 16px;
-  color: var(--muted);
-  font-size: 0.6875rem;
-  line-height: 1.6;
-}
 .site-footer {
   display: flex;
   align-items: center;
@@ -931,6 +803,114 @@ figure {
 .back-to-top {
   display: flex;
   gap: 14px;
+}
+
+.example-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.example {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.example h3 {
+  margin-block: 20px 12px;
+}
+.example p {
+  font-size: 0.875rem;
+}
+.illustration-note {
+  margin-top: 28px;
+  font-size: 0.75rem;
+}
+.service-card .check-list {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.service-card .check-list li {
+  font-size: 0.8125rem;
+}
+.management-copy .scope-note {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 0.8125rem;
+}
+.about-sam,
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.about-sam p + p {
+  margin-top: 16px;
+}
+.about-sam .text-link {
+  margin-top: 20px;
+}
+.contact-copy p:not(.eyebrow) {
+  margin-top: 24px;
+}
+.contact-form {
+  display: grid;
+  gap: 22px;
+  align-content: start;
+}
+.contact-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.field {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+.field label {
+  font-size: 0.8125rem;
+  font-weight: 550;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #a6b2ad;
+  border-radius: 5px;
+  padding: 12px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.5;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+.contact-form .button {
+  justify-self: start;
+  cursor: pointer;
+  font-family: inherit;
+}
+@media (max-width: 800px) {
+  .example-grid,
+  .about-sam,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .service-card h3 {
+    max-width: none;
+  }
+}
+@media (max-width: 480px) {
+  .contact-fields {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .principle-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (min-width: 1400px) {
@@ -967,9 +947,6 @@ figure {
   }
   .management-list {
     grid-template-columns: 1fr;
-  }
-  .examples-layout {
-    gap: 48px;
   }
   .service-card,
   .plan-card {
@@ -1019,15 +996,6 @@ figure {
   .workflow-card strong {
     font-size: 0.875rem;
   }
-  .capabilities-strip > div {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 18px 28px;
-  }
-  .capabilities-strip span:first-child {
-    flex-basis: 100%;
-    text-align: center;
-  }
   .split-heading {
     align-items: start;
     flex-direction: column;
@@ -1037,7 +1005,7 @@ figure {
     max-width: 550px !important;
   }
   .service-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
   .management {
     grid-template-columns: 1fr;
@@ -1050,14 +1018,6 @@ figure {
     max-width: 500px;
     width: 100%;
     justify-self: center;
-  }
-  .examples-layout {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-  .illustration-note {
-    max-width: none !important;
-    width: fit-content;
   }
   .principle-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1171,10 +1131,6 @@ figure {
   .workflow-connector span {
     font-size: 0.5rem;
   }
-  .capabilities-strip > div {
-    gap: 14px 20px;
-    font-size: 0.625rem;
-  }
   .section {
     padding-block: 60px;
   }
@@ -1187,17 +1143,6 @@ figure {
   .eyebrow {
     font-size: 0.625rem;
     margin-bottom: 18px;
-  }
-  .frustration-list,
-  .service-grid,
-  .principle-grid {
-    grid-template-columns: 1fr;
-  }
-  .frustration-list li {
-    padding-block: 15px;
-  }
-  .problem-close strong {
-    display: block;
   }
   .service-card {
     padding: 26px;
@@ -1218,10 +1163,6 @@ figure {
   }
   .map-systems li {
     font-size: 0.5625rem;
-  }
-  .example {
-    grid-template-columns: 22px 1fr;
-    gap: 12px;
   }
   .principle-grid {
     gap: 30px;
@@ -1276,14 +1217,6 @@ figure {
   }
   .final-cta {
     padding-block: 60px;
-  }
-  .final-inner .eyebrow {
-    font-size: 0.5625rem;
-    max-width: 260px;
-    margin-inline: auto;
-  }
-  .final-inner h2 {
-    font-size: 2rem;
   }
   .site-footer {
     gap: 14px;
