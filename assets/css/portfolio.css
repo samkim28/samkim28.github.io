@@ -180,6 +180,28 @@ h1 {
   gap: 22px;
 }
 
+.business-callout {
+  max-width: 500px;
+  margin-bottom: 23px;
+  padding: 16px;
+  border: 2px solid var(--blue);
+  background: #e4e7f5;
+}
+
+.business-callout h3 {
+  margin: 0 0 12px;
+  font-size: 1.125rem;
+}
+
+.business-callout p {
+  margin-bottom: 18px;
+}
+
+.business-callout .button {
+  max-width: 100%;
+  gap: 12px;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -488,6 +510,18 @@ a.company:hover {
 
   .end {
     padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .navlinks {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
   }
 }
 

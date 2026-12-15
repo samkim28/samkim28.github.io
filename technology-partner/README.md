@@ -1,6 +1,6 @@
 # Technology Partner landing page
 
-A standalone page for the exploratory business concept. It follows this site's plain HTML/CSS structure and adds no dependencies, build step, JavaScript or links to the personal site's navigation.
+A standalone page for the exploratory business concept. It follows this site's plain HTML/CSS structure and adds no dependencies, build step or JavaScript. The personal homepage links here through “Services” in its navigation and a small-business callout in its About section.
 
 ## Files and editing
 
@@ -36,7 +36,7 @@ Validated locally with a temporary Playwright script, Chromium (Brave), HTML Val
 - Desktop and mobile axe scans pass WCAG A/AA checks with no violations.
 - Keyboard skip navigation, service navigation and reduced-motion support pass.
 - Contact CTAs reach the on-page form. Required fields and a POST submission were checked with the network request intercepted locally; no message was sent.
-- Metadata includes `noindex, nofollow`; the personal homepage and navigation are unchanged.
+- Metadata includes `noindex, nofollow`. Homepage navigation and About links resolve to the landing page; their responsive layouts and accessibility were checked separately.
 - Desktop and mobile screenshots were inspected for layout and typography.
 
 These checks do not test message delivery or a live GitHub Pages deployment.
