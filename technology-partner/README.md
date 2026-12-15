@@ -8,6 +8,8 @@ A standalone page for the exploratory business concept. It follows this site's p
 - `../assets/css/technology-partner.css`: page-only styling, design tokens and responsive layouts. The original portfolio stylesheet is not loaded or changed.
 - `favicon.svg`: the page's own geometric mark. “Technology Partner” is a descriptive working name, not an established business identity.
 
+The theme follows the personal site: cream paper (`#f5f2e9`), cobalt blue (`#203cc5`), Arial, local Instrument Serif italic headings, monospace labels, square borders and offset shadows. Styling stays in the page-only stylesheet so the personal site is unaffected.
+
 The header and hero contact links open `#contact` on this page. Its accessible, native HTML form reuses the personal website’s existing Formspree endpoint (`https://formspree.io/f/mgakzgyj`), with a subject identifying Technology Partner inquiries. No new contact service or email address is needed. If the endpoint changes, update the form’s `action` here and on the personal website.
 
 The page introduces three illustrative problems, then groups services into finding better tools, making everyday work easier and keeping things running. A short introduction to Sam uses information already on the personal website. The stated support scope covers business software and workflows; hardware repair, network maintenance, specialist cybersecurity and emergency IT support are excluded.

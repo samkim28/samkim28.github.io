@@ -1,13 +1,21 @@
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-italic.ttf") format("truetype");
+}
+
 :root {
   color-scheme: light;
-  --paper: #fafbf9;
-  --white: #fff;
-  --ink: #20282d;
-  --muted: #5b646a;
-  --accent: #4256b9;
-  --accent-soft: #eef0fa;
-  --line: #dfe4e2;
-  --tint: #f2f5f2;
+  --paper: #f5f2e9;
+  --white: var(--paper);
+  --ink: #171715;
+  --muted: #57564f;
+  --accent: #203cc5;
+  --accent-soft: #e4e7f5;
+  --line: #171715;
+  --tint: #f5f2e9;
 }
 
 * {
@@ -18,11 +26,14 @@ html {
   scroll-padding-top: 30px;
 }
 body {
-  margin: 0;
+  margin: 24px auto;
   background: var(--paper);
   color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
+  width: calc(100% - 48px);
+  max-width: 1100px;
+  border: 2px solid var(--ink);
 }
 a {
   color: inherit;
@@ -42,24 +53,26 @@ h1,
 h2,
 h3 {
   margin: 0;
-  font-weight: 550;
+  font-weight: 700;
 }
 h1 {
-  font-size: clamp(3.25rem, 5.4vw, 4.75rem);
-  letter-spacing: -0.06em;
-  line-height: 1.04;
+  font-size: clamp(3rem, 4.6vw, 4.1rem);
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+  font-weight: 900;
 }
 h1 span {
   color: var(--accent);
 }
 h2 {
   font-size: clamp(2rem, 3.25vw, 2.875rem);
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   line-height: 1.16;
   text-wrap: balance;
+  font: italic clamp(2.25rem, 3.8vw, 3rem) / 1.1 "Instrument Serif", Georgia, serif;
 }
 h2 span {
-  color: var(--muted);
+  color: var(--accent);
 }
 h3 {
   font-size: 1.125rem;
@@ -75,7 +88,7 @@ figure {
   margin: 0;
 }
 ::selection {
-  background: #dce1fb;
+  background: #e4e7f5;
   color: var(--ink);
 }
 :focus-visible {
@@ -83,15 +96,14 @@ figure {
   outline-offset: 5px;
 }
 .container {
-  width: min(1160px, calc(100% - 96px));
+  width: calc(100% - 60px);
   margin-inline: auto;
 }
 .section {
-  padding-block: 104px;
+  padding-block: 72px;
 }
 .section-tinted {
   background: var(--tint);
-  border-block: 1px solid var(--line);
 }
 .icon-library {
   position: absolute;
@@ -117,6 +129,7 @@ figure {
   padding: 12px 18px;
   background: var(--white);
   transform: translateY(-180%);
+  border: 2px solid var(--ink);
 }
 .skip-link:focus {
   transform: translateY(0);
@@ -125,9 +138,10 @@ figure {
 .mini-label {
   font-size: 0.6875rem;
   line-height: 1.6;
-  font-weight: 600;
-  letter-spacing: 0.11em;
+  font-weight: 400;
+  letter-spacing: 0.045em;
   text-transform: uppercase;
+  font-family: "Courier New", monospace;
 }
 .eyebrow {
   color: var(--accent);
@@ -155,10 +169,10 @@ figure {
   margin: 0 0 4px !important;
 }
 .site-header {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
 }
 .header-inner {
-  min-height: 90px;
+  min-height: 76px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -168,9 +182,9 @@ figure {
   display: inline-flex;
   align-items: center;
   gap: 11px;
-  font-size: 1rem;
-  font-weight: 650;
-  letter-spacing: -0.045em;
+  font-size: 1.125rem;
+  font-weight: 900;
+  letter-spacing: -0.06em;
   white-space: nowrap;
 }
 .wordmark-dot {
@@ -192,7 +206,7 @@ figure {
   width: 16px;
   height: 16px;
   border: 1.7px solid currentColor;
-  border-radius: 3px;
+  border-radius: 0;
 }
 .brand-mark::before {
   top: 0;
@@ -205,9 +219,10 @@ figure {
 }
 .nav-links {
   display: flex;
-  gap: 30px;
+  gap: 12px;
   font-size: 0.8125rem;
-  color: var(--muted);
+  color: var(--ink);
+  font-weight: 700;
 }
 .nav-links a,
 .header-cta,
@@ -226,7 +241,7 @@ figure {
   align-items: center;
   gap: 20px;
   font-size: 0.8125rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 .header-cta:hover {
   color: var(--accent);
@@ -237,9 +252,9 @@ figure {
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
-  gap: 64px;
+  gap: 40px;
   align-items: center;
-  padding-block: 85px 90px;
+  padding-block: 64px;
 }
 .hero .eyebrow {
   display: flex;
@@ -251,7 +266,7 @@ figure {
 .small-dot {
   width: 6px;
   height: 6px;
-  border-radius: 50%;
+  border-radius: 0;
   background: var(--accent);
   flex: 0 0 auto;
 }
@@ -278,21 +293,22 @@ figure {
   justify-content: center;
   align-items: center;
   gap: 22px;
-  padding: 16px 20px;
-  border: 1px solid var(--accent);
-  border-radius: 6px;
+  padding: 12px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
   background: var(--accent);
   color: var(--white);
   font-size: 0.8125rem;
-  font-weight: 550;
+  font-weight: 700;
   line-height: 1.5;
   transition:
     background 0.2s,
     box-shadow 0.2s;
+  box-shadow: 4px 4px 0 var(--ink);
 }
 .button:hover {
-  background: #34469b;
-  box-shadow: 0 3px 12px #20282d12;
+  background: #182e9c;
+  box-shadow: 2px 2px 0 var(--ink);
 }
 .button .icon {
   width: 18px;
@@ -307,9 +323,9 @@ figure {
 }
 .hero-visual {
   padding: 26px 28px 30px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #f0f3f0;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: #f5f2e9;
 }
 .visual-heading {
   display: flex;
@@ -332,9 +348,9 @@ figure {
   gap: 12px;
   padding: 18px;
   background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  box-shadow: 0 4px 14px #20282d04;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--ink);
 }
 .workflow-card .mini-label {
   display: block;
@@ -343,7 +359,7 @@ figure {
 }
 .workflow-card strong {
   font-size: 0.8125rem;
-  font-weight: 550;
+  font-weight: 700;
 }
 .icon-tile {
   width: 41px;
@@ -353,13 +369,13 @@ figure {
   justify-content: center;
   background: var(--accent-soft);
   color: var(--accent);
-  border: 1px solid #e0e4f4;
-  border-radius: 8px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
   flex-shrink: 0;
 }
 .inquiry .small-dot {
   margin-left: auto;
-  background: #6e8d74;
+  background: #203cc5;
 }
 .workflow-connector {
   display: flex;
@@ -374,13 +390,13 @@ figure {
   position: absolute;
   left: 50%;
   height: 100%;
-  border-left: 1px solid #bcc6bf;
+  border-left: 1px solid #171715;
 }
 .workflow-connector span {
   position: relative;
   padding: 6px 12px;
-  background: #f0f3f0;
-  color: #616d65;
+  background: #f5f2e9;
+  color: #57564f;
   font-size: 0.5625rem;
 }
 .workflow-tools {
@@ -396,9 +412,9 @@ figure {
   left: 16.67%;
   right: 16.67%;
   height: 14px;
-  border: 1px solid #bcc6bf;
+  border: 1px solid #171715;
   border-bottom: 0;
-  border-radius: 5px 5px 0 0;
+  border-radius: 0;
 }
 .workflow-tools > div {
   display: flex;
@@ -408,9 +424,9 @@ figure {
   gap: 12px;
   padding: 18px 3px;
   border: 1px solid var(--line);
-  border-radius: 7px;
-  background: #f9fbf9;
-  color: #526458;
+  border-radius: 0;
+  background: #f5f2e9;
+  color: #57564f;
   font-size: 0.5625rem;
 }
 .workflow-tools .icon {
@@ -422,16 +438,16 @@ figure {
   height: 36px;
 }
 .outcome {
-  border-color: #ced6ea;
-  background: #f9faff;
+  border-color: #171715;
+  background: #e4e7f5;
 }
 .check-circle {
   display: grid;
   place-items: center;
   width: 32px;
   height: 32px;
-  border: 1px solid #dce2f8;
-  border-radius: 50%;
+  border: 1px solid #171715;
+  border-radius: 0;
   background: var(--accent-soft);
   color: var(--accent);
   flex-shrink: 0;
@@ -463,8 +479,8 @@ figure {
   align-items: start;
   padding: 30px 28px 24px;
   background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 9px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
 }
 .service-card h3 {
   margin-block: 24px 12px;
@@ -517,8 +533,8 @@ figure {
 }
 .system-map {
   padding: 28px 20px 22px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
   background: var(--tint);
 }
 .map-owner {
@@ -530,8 +546,8 @@ figure {
   margin-inline: auto;
   padding: 12px 20px;
   background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 6px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
   font-size: 0.75rem;
 }
 .map-owner .icon {
@@ -542,7 +558,7 @@ figure {
   height: 30px;
   width: 1px;
   margin-inline: auto;
-  background: #bcc6d8;
+  background: #171715;
 }
 .map-partner {
   position: relative;
@@ -554,17 +570,17 @@ figure {
   max-width: 285px;
   margin-inline: auto;
   padding: 22px 12px;
-  border: 1px solid #cbd2ec;
-  border-radius: 9px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
   background: var(--white);
-  box-shadow: 0 6px 16px #4256b908;
+  box-shadow: 4px 4px 0 var(--ink);
 }
 .map-partner .brand-mark {
   margin-bottom: 4px;
 }
 .map-partner strong {
   font-size: 0.875rem;
-  font-weight: 550;
+  font-weight: 700;
 }
 .map-partner > span:last-child {
   color: var(--muted);
@@ -584,9 +600,9 @@ figure {
   right: 16.67%;
   height: 16px;
   top: -16px;
-  border: 1px solid #bcc6d8;
+  border: 1px solid #171715;
   border-bottom: 0;
-  border-radius: 5px 5px 0 0;
+  border-radius: 0;
 }
 .map-systems li {
   position: relative;
@@ -598,7 +614,7 @@ figure {
   padding: 15px 3px;
   background: var(--paper);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 0;
   font-size: 0.625rem;
   color: var(--muted);
 }
@@ -608,12 +624,12 @@ figure {
   top: -13px;
   height: 12px;
   width: 1px;
-  background: #bcc6d8;
+  background: #171715;
 }
 .map-systems .icon {
   width: 19px;
   height: 19px;
-  color: #617181;
+  color: #203cc5;
 }
 .system-map figcaption {
   color: var(--muted);
@@ -642,15 +658,15 @@ figure {
   margin-bottom: 4px;
 }
 .approach {
-  background: #222e2b;
-  color: #f6f8f5;
+  background: var(--paper);
+  color: var(--ink);
 }
 .approach .eyebrow,
 .approach h2 span {
-  color: #bdc8be;
+  color: var(--accent);
 }
 .approach p {
-  color: #bdc8be;
+  color: var(--muted);
 }
 .principle-grid {
   display: grid;
@@ -658,16 +674,17 @@ figure {
   gap: 44px 48px;
 }
 .principle-grid article {
-  border-top: 1px solid #45514b;
+  border-top: 1px solid var(--ink);
   padding-top: 22px;
 }
 .principle-number {
-  color: #a4b4a7;
+  color: var(--accent);
   font-size: 0.6875rem;
+  font-family: "Courier New", monospace;
 }
 .principle-grid h3 {
   margin-block: 18px 12px;
-  font-weight: 500;
+  font-weight: 700;
 }
 .principle-grid p {
   font-size: 0.875rem;
@@ -694,10 +711,11 @@ figure {
   place-items: center;
   width: 38px;
   height: 38px;
-  border: 1px solid var(--line);
-  border-radius: 50%;
+  border: 2px solid var(--ink);
+  border-radius: 0;
   color: var(--accent);
   font-size: 0.6875rem;
+  font-family: "Courier New", monospace;
 }
 .process-grid h3 {
   margin-block: 24px 12px;
@@ -714,8 +732,8 @@ figure {
   display: flex;
   flex-direction: column;
   padding: 30px 26px 24px;
-  border: 1px solid var(--line);
-  border-radius: 9px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
   background: var(--paper);
 }
 .plan-card h3 {
@@ -738,7 +756,8 @@ figure {
   margin-top: auto;
   color: var(--ink);
   font-size: 0.75rem;
-  font-weight: 550;
+  font-weight: 700;
+  font-family: "Courier New", monospace;
 }
 .pricing-note {
   margin-top: 24px;
@@ -767,14 +786,13 @@ figure {
 .industry-list li {
   padding: 12px 16px;
   border: 1px solid var(--line);
-  border-radius: 5px;
-  color: var(--muted);
+  border-radius: 0;
+  color: var(--ink);
   font-size: 0.75rem;
   background: var(--white);
 }
 .final-cta {
-  border-block: 1px solid var(--line);
-  background: #eef1ef;
+  background: #f5f2e9;
   padding-block: 82px;
 }
 .site-footer {
@@ -870,18 +888,22 @@ figure {
 .field label {
   font-size: 0.8125rem;
   font-weight: 550;
+  font: 700 0.6875rem / 1.5 "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.045em;
 }
 .field input,
 .field textarea {
   width: 100%;
   min-width: 0;
-  border: 1px solid #a6b2ad;
-  border-radius: 5px;
-  padding: 12px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  padding: 12px;
   background: var(--paper);
   color: var(--ink);
   font: inherit;
   line-height: 1.5;
+  box-shadow: 3px 3px 0 var(--ink);
 }
 .field textarea {
   resize: vertical;
@@ -913,15 +935,56 @@ figure {
   }
 }
 
+/* Keep the page inside the same paper frame as the personal site. */
+html {
+  background: var(--paper);
+}
+main > section {
+  border-bottom: 2px solid var(--ink);
+}
+.section.container,
+.hero.container {
+  width: 100%;
+  padding-inline: 30px;
+}
+.nav-links a {
+  padding: 6px 10px;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.nav-links a:hover {
+  background: var(--accent-soft);
+  box-shadow: 2px 2px 0 var(--ink);
+  text-decoration: none;
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 3px 3px 0 var(--accent);
+}
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    margin: 0;
+  }
+}
+@media (max-width: 480px) {
+  .section.container,
+  .hero.container {
+    padding-inline: 20px;
+  }
+}
+
 @media (min-width: 1400px) {
   .hero {
-    padding-block: 105px;
+    padding-block: 72px;
   }
 }
 
 @media (max-width: 1050px) {
   .container {
-    width: calc(100% - 64px);
+    width: calc(100% - 60px);
   }
   .hero {
     gap: 32px;
@@ -979,7 +1042,7 @@ figure {
     padding-block: 64px;
   }
   h1 {
-    font-size: clamp(3.5rem, 8.5vw, 4.75rem);
+    font-size: clamp(3rem, 7.5vw, 4.1rem);
   }
   .hero .eyebrow {
     font-size: 0.625rem;
@@ -1084,7 +1147,7 @@ figure {
     gap: 38px;
   }
   h1 {
-    font-size: clamp(2.875rem, 12.5vw, 3.75rem);
+    font-size: clamp(2.25rem, 11.5vw, 3.75rem);
   }
   .hero .eyebrow {
     font-size: 0.5rem;
@@ -1138,7 +1201,7 @@ figure {
     margin-bottom: 32px;
   }
   h2 {
-    font-size: 2rem;
+    font-size: 2.4375rem;
   }
   .eyebrow {
     font-size: 0.625rem;
@@ -1166,6 +1229,7 @@ figure {
   }
   .principle-grid {
     gap: 30px;
+    grid-template-columns: 1fr;
   }
   .principle-grid h3 {
     margin-top: 12px;
